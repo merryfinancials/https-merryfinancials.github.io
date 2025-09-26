@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Merry Financials — Reed Merryweather</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;line-height:1.5;color:#111;margin:0;padding:0;background:#f8fafc}
+    .wrap{max-width:900px;margin:40px auto;padding:28px;background:#fff;border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,.06)}
+    h1{margin:0 0 6px;font-size:26px}
+    p.lead{margin:0 0 18px;color:#333}
+    .meta{display:flex;gap:18px;flex-wrap:wrap;margin:18px 0}
+    .meta div{background:#f1f5f9;padding:10px 12px;border-radius:6px}
+    section{margin-top:18px}
+    footer{margin-top:28px;font-size:13px;color:#666}
+    a{color:#0b63d6}
+    .license{background:#eef2ff;padding:12px;border-radius:6px}
+  </style>
+</head>
+<body>
+  <div class="wrap" role="main">
+    <h1>Merry Financials — Reed Merryweather</h1>
+    <p class="lead">Licensed life insurance agent providing mortgage protection, term life, and final expense solutions. Licensed in Utah (UT) and Nebraska (NE).</p>
+
+    <div class="meta" aria-label="contact details">
+      <div><strong>Phone</strong><br/><a href="tel:+13854335553">+1 (385) 433-5553</a></div>
+      <div><strong>Email</strong><br/><a href="mailto:merryfinancials@gmail.com">merryfinancials@gmail.com</a></div>
+      <div><strong>Location</strong><br/>Omaha, NE (serving UT & NE and remotely nationwide)</div>
+    </div>
+
+    <section>
+      <h2>What I do</h2>
+      <p>I help homeowners protect their mortgage and families with affordable life insurance. Typical products include mortgage protection term policies, level term, and final expense plans. I work with licensed carriers and assist clients from application through policy issue and claim support.</p>
+    </section>
+
+    <section class="license">
+      <h3>Licensing & Compliance</h3>
+      <p>Agent: Reed Merryweather — Licensed producer in Utah (UT License #: <em>21231242</em>) and Nebraska. Symmetry Financial Group affiliate. All calls and solicitations comply with applicable state laws and Do-Not-Call rules.</p>
+    </section>
+
+    <section>
+      <h2>Privacy & Data Use</h2>
+      <p>We use contact information only to respond to insurance inquiries, provide quotes, and service policies. We do not sell personal data. If you no longer wish to be contacted, reply to any message with the word "STOP" or email reed@merryfinancials.com.</p>
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> Merry Financials. This site is intended to provide general information and is not a contract. For carrier-specific policy terms, please refer to the issuing insurer.</p>
+    </footer>
+  </div>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
